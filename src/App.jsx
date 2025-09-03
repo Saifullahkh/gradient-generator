@@ -38,9 +38,7 @@ function App() {
      
    }
 
-   console.log(colors);
    setGradient(colors)
-   
   }
 
   const onCopy = (css) => {
